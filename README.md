@@ -1,5 +1,9 @@
-# HSLC previous-year questions (2026)
+# HSLC previous-year question papers (SEBA / ASSEB, Class 10)
 
-Ten real questions from each 2026 SEBA/ASSEB HSLC (Class 10) question paper, with the paper and question number for every question.
+Ten years of real HSLC question papers per subject, as PDFs, served by the page in `index.html` (GitHub Pages).
 
-Open `index.html` (GitHub Pages) or `hslc-2026-questions.pdf`.
+- `assamese-mil/`, `english/`, `general-mathematics/`, `general-science/`, `social-science/`, `advanced-mathematics/` — one PDF per year, named by year.
+- Every PDF is the board paper as printed, checked against the paper code on its cover (01 / C1 / C2 / C3 / C4 / 19).
+- Advanced Mathematics has 7 papers; 2022 is missing for every subject because no public collection holds it.
+
+Live: https://debashishthakuria.github.io/hslc-pyq/
